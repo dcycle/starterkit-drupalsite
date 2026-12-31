@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.basic
     - field.storage.block_content.body
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: foetbaMhlB6uLc2bn-PESvaPkbuDWj0MEjpQVwQiP-o
 id: block_content.basic.body
@@ -22,4 +22,5 @@ default_value_callback: ''
 settings:
   display_summary: false
   required_summary: false
+  allowed_formats: {  }
 field_type: text_with_summary
