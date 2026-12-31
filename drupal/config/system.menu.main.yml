@@ -1,7 +1,7 @@
 uuid: 59a6b53b-df68-4afd-8a80-c138e46ad0c8
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
 id: main

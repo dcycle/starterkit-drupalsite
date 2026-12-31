@@ -1,7 +1,7 @@
 uuid: c08c19d7-7dd4-4edc-ab4e-aae308d993c6
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: vymHlgJy26BuI5GGj9-IXjwR3dRC5C0tij4BpWJnoqw
 id: feedback

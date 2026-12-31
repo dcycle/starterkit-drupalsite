@@ -1,7 +1,7 @@
 uuid: c4c5fc41-9714-4a71-8aab-5b85c347271d
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: Y9NmnZHQq20ASSyTNA6JnwtWrJJiSajOehGDtmUFdM0
 name: medium

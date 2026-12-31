@@ -24,4 +24,4 @@ settings:
   level: 1
   depth: null
   expand_all_items: false
-visibility: {  }
+visibility: {}

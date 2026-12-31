@@ -17,8 +17,8 @@ bundle: user
 mode: compact
 content:
   masquerade:
-    settings: {  }
-    third_party_settings: {  }
+    settings: {}
+    third_party_settings: {}
     weight: 50
     region: content
   user_picture:
@@ -29,7 +29,7 @@ content:
       image_style: thumbnail
       image_loading:
         attribute: lazy
-    third_party_settings: {  }
+    third_party_settings: {}
     weight: 0
     region: content
 hidden:

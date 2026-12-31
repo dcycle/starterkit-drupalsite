@@ -1,6 +1,6 @@
 _core:
   default_config_hash: uZHsLrDp1ThO0RvupHKcPzLOyVvWexm58JTTHNDo7yc
-display_extenders: {  }
+display_extenders: {}
 sql_signature: false
 ui:
   show:
