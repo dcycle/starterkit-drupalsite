@@ -31,18 +31,22 @@ composer config repositories.drupal composer https://packages.drupal.org/8
 
 composer require \
   drupal/devel \
-  drupal/field_group \
-  drupal/email_registration \
+  drupal/field_group:^5.0@beta \
   drupal/token \
   drupal/metatag \
   drupal/pathauto \
-  drupal/webform:^6 \
   drupal/paragraphs \
   drupal/masquerade \
   drupal/bootstrap \
-  drupal/stage_file_proxy:^1 \
-  drupal/letsencrypt_challenge \
-  drupal/smtp
+  drupal/stage_file_proxy \
+  drupal/smtp \
+  drupal/contact \
+  drupal/search \
+  drupal/shortcut \
+  drupal/text_with_summary \
+  drupal/toolbar \
+  drupal/olivero \
+  drupal/claro
 
 # If plugins are not allowed as per https://getcomposer.org/allow-plugins (see
 # above) then modules/contrib will not exist. Fail fast is such is the case.
