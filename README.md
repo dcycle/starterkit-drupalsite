@@ -1,7 +1,7 @@
 Dcycle Drupal Starterkit
 =====
 
-[![CircleCI](https://circleci.com/gh/dcycle/starterkit-drupalsite/tree/master.svg?style=svg)](https://circleci.com/gh/dcycle/starterkit-drupalsite/tree/master)
+[![GitHub Actions](https://github.com/dcycle/starterkit-drupalsite/tree/master.svg?style=svg)](../../actions/workflows/config.yml)
 
 Contents
 -----
