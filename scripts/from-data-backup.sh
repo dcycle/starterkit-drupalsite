@@ -67,7 +67,7 @@ fi
 echo "Performing a clean install..."
 ./scripts/docker-compose.sh exec -T drupal /bin/bash -c "drush si -y"
 echo "Grabbing the sql database..."
-./scripts/docker-compose.sh exec -T drupal /bin/bash -c "drush sqlc < $FULLDIRONCONTAINER/db.sql"
+./scripts/docker-compose.sh exec -T drupal /bin/bash -c "$(drush sql:connect) < $FULLDIRONCONTAINER/db.sql"
 echo "Grabbing public files..."
 ./scripts/docker-compose.sh exec -T drupal /bin/bash -c "cp -r $FULLDIRONCONTAINER/files/* /var/www/html/sites/default/files/"
 echo "Grabbing private files..."
