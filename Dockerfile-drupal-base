@@ -1,4 +1,5 @@
 FROM dcycle/drupal:12
+RUN composer self-update
 
 COPY drupal/scripts /scripts
 COPY drupal/settings/settings.php /var/www/html/sites/default/settings.php

@@ -38,7 +38,13 @@ OUTPUT=$(echo 'select * from users limit 1'|{ mysql --user=root --password="$MYS
 if [[ "$OUTPUT" == *"ERROR"* ]]; then
   echo "Using starter data because we did not find an entry in the users table."
   echo "Installing the starter database..."
-  drush sqlc  < /starter-data/initial.sql
+  mariadb \
+  --user=root \
+  --password="$MYSQL_ROOT_PASSWORD" \
+  --host=mysql \
+  --port=3306 \
+  --database=drupal \
+  < /starter-data/initial.sql
   if [ -d /starter-data/files ]; then
     echo "Instaling the starter files such as images..."
     cp -r /starter-data/files/* /var/www/html/sites/default/files/

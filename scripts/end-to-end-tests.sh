@@ -8,7 +8,15 @@ set -e
 USER=admin
 PASS=$(./scripts/uuid.sh)
 echo 'Updating password for admin so our testbot knows how to login'
-docker compose exec -T drupal /bin/bash -c 'drush upwd $(drush uinf --uid=1 --field=name) '"$PASS"
+
+docker compose exec -T drupal /bin/bash -c '
+USER_NAME=$(drush $DRUSHENV uinf --uid=1 --fields=name --format=json | php -r "
+$data = json_decode(stream_get_contents(STDIN), true);
+echo $data["1"]["name"] ?? "";
+")
+
+drush $DRUSHENV user:password "'$USER_NAME'" "'$PASS'"
+'
 
 echo 'Running our tests'
 docker run -e DRUPALUSER=admin -e DRUPALMAIL="user+1@localhost.localdomain" -e DRUPALPASS="$PASS" --rm -v "$(pwd)"/tests/browser-tests:/app/test \
