@@ -1,7 +1,7 @@
 uuid: 920fb939-b49f-43b5-a56e-a7a6bf84be6e
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: M7yqicYkU36hRy5p9drAaGBBihhUD1OyujFrAaQ93ZE
 id: html_time

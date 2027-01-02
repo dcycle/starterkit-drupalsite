@@ -1,7 +1,7 @@
 uuid: 8111b770-f002-4e4e-ac1f-43697e37410f
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: AeW1SEDgb1OTQACAWGhzvMknMYAJlcZu0jljfeU3oso
 name: Article

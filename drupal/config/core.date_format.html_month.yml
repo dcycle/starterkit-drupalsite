@@ -1,7 +1,7 @@
 uuid: bad541bd-65fc-4fa0-ba3e-03e50ca5cfde
 langcode: en
 status: true
-dependencies: {  }
+dependencies: {}
 _core:
   default_config_hash: Z7KuCUwM_WdTNvLcoltuX3_8d-s-8FZkTN6KgNwF0eM
 id: html_month

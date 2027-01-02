@@ -48,7 +48,13 @@ drush $DRUSHENV cr
 
 echo "User 1 should not be used in day-to-day operations, change its password"
 echo "at every deployment (use drush $DRUSHENV uli to get a login link to user 1)"
-drush $DRUSHENV upwd $(drush $DRUSHENV uinf --uid=1 --field=name) $RANDOM$RANDOM$RANDOM$RANDOM$RANDOM
+
+USER_NAME=$(drush $DRUSHENV uinf --uid=1 --fields=name --format=json | php -r '
+$data = json_decode(stream_get_contents(STDIN), true);
+echo $data["1"]["name"] ?? "";
+')
+
+drush $DRUSHENV user:password $USER_NAME $RANDOM$RANDOM$RANDOM$RANDOM$RANDOM
 
 echo "Run cron, try not to fail if there is no mailserver"
 drush $DRUSHENV cron | true

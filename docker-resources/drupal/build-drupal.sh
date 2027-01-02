@@ -12,7 +12,7 @@
 set -e
 
 # See https://github.com/composer/composer/issues/11093
-composer self-update 2.4.1
+composer self-update
 
 # See https://getcomposer.org/allow-plugins
 composer config --no-plugins allow-plugins.composer/installers true
@@ -31,18 +31,23 @@ composer config repositories.drupal composer https://packages.drupal.org/8
 
 composer require \
   drupal/devel \
-  drupal/field_group \
-  drupal/email_registration \
+  drupal/field_group:^5.0@beta \
+  drupal/email_registration:^2.0@RC \
   drupal/token \
   drupal/metatag \
   drupal/pathauto \
-  drupal/webform:^6 \
   drupal/paragraphs \
   drupal/masquerade \
   drupal/bootstrap \
-  drupal/stage_file_proxy:^1 \
-  drupal/letsencrypt_challenge \
-  drupal/smtp
+  drupal/stage_file_proxy \
+  drupal/smtp \
+  drupal/contact \
+  drupal/search \
+  drupal/shortcut \
+  drupal/text_with_summary \
+  drupal/toolbar \
+  drupal/olivero \
+  drupal/claro
 
 # If plugins are not allowed as per https://getcomposer.org/allow-plugins (see
 # above) then modules/contrib will not exist. Fail fast is such is the case.

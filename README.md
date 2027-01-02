@@ -1,7 +1,7 @@
 Dcycle Drupal Starterkit
 =====
 
-[![CircleCI](https://circleci.com/gh/dcycle/starterkit-drupalsite/tree/master.svg?style=svg)](https://circleci.com/gh/dcycle/starterkit-drupalsite/tree/master)
+[![GitHub Actions](https://github.com/dcycle/starterkit-drupalsite/tree/master.svg?style=svg)](../../actions/workflows/config.yml)
 
 Contents
 -----
@@ -43,7 +43,7 @@ Contents
 About
 -----
 
-A starterkit to build a Drupal 11 project.
+A starterkit to build a Drupal 12 project.
 
 ### Features
 
@@ -458,7 +458,7 @@ Getting a local version of the database
 
 If you have a .sql file with the database database, you can run:
 
-./scripts/docker-compose.sh exec -T drupal /bin/bash -c 'drush sqlc' < /path/to/db.sql
+./scripts/docker-compose.sh exec -T drupal /bin/bash -c 'drush sql:connect' < /path/to/db.sql
 
 You can set up the Stage File Proxy module to fetch files from the live server instead of importing the files.
 
@@ -526,7 +526,7 @@ To do this, you can enable and observe slow queries.
 
 ### Get a database command line prompt
 
-    drush sqlc
+    drush sql:connect
 
 ### Enable slow query logging
 
