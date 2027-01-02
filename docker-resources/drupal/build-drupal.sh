@@ -32,7 +32,7 @@ composer config repositories.drupal composer https://packages.drupal.org/8
 composer require \
   drupal/devel \
   drupal/field_group:^5.0@beta \
-  drupal/email_registration:^2.0@RC' \
+  drupal/email_registration:^2.0@RC \
   drupal/token \
   drupal/metatag \
   drupal/pathauto \
