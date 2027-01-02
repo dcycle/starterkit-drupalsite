@@ -12,7 +12,7 @@
 set -e
 
 # See https://github.com/composer/composer/issues/11093
-composer self-update 2.4.1
+composer self-update
 
 # See https://getcomposer.org/allow-plugins
 composer config --no-plugins allow-plugins.composer/installers true
@@ -32,6 +32,7 @@ composer config repositories.drupal composer https://packages.drupal.org/8
 composer require \
   drupal/devel \
   drupal/field_group:^5.0@beta \
+  drupal/email_registration:^2.0@RC' \
   drupal/token \
   drupal/metatag \
   drupal/pathauto \
