@@ -15,11 +15,6 @@ targetEntityType: user
 bundle: user
 mode: default
 content:
-  masquerade:
-    settings: {}
-    third_party_settings: {}
-    weight: 50
-    region: content
   member_for:
     weight: 5
     region: content
@@ -31,8 +26,6 @@ content:
       image_style: thumbnail
       image_loading:
         attribute: lazy
-    third_party_settings: {}
     weight: 0
     region: content
-hidden:
-  created: true
+hidden: {}
